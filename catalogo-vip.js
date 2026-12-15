@@ -1,6 +1,5 @@
 /* Catalogo VIP - Club Aura. Version 3 - FINAL. Para agregar una imagen: subi el archivo a GitHub y agrega 1 renglon con el nombre exacto. */
 var VIP_IMAGES=[
-'093542fc932818b65eb77aae30ab8a39.jpg',
 '10.png',
 '11%20%281%29.png',
 '11.png',
